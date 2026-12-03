@@ -11,3 +11,6 @@ assets-original/
 *.tsbuildinfo
 *.log
 .DS_Store
+
+.vercel
+.env*
