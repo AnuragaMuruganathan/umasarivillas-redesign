@@ -1,0 +1,20 @@
+{
+  "site": "umasari-villa",
+  "industry": "villa",
+  "style": {
+    "primary": "#92 Mid-Century Modern",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#63 Split-Screen Layout", "#64 Full-Bleed Image"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Asul"],
+  "palette": ["#ff5b57", "#1e1a11", "#f6f5f3"],
+  "hero": "full-width rice terrace and pool photograph above a flat coral-free name band, concise booking action, no text over photography",
+  "sections": ["photograph and monumental name hero", "split welcome with rice terrace image", "interactive room explorer", "editorial facilities rows", "full-width dining feature", "six-item experience grid and asymmetric gallery", "compact testimonial", "contact and short footer"],
+  "motifs": ["horizontal pavilion roofline from the original logo echoed by wide media divisions"],
+  "components": ["RoomExplorer", "HeroSlideshow", "ExperienceGrid", "ResponsivePicture"],
+  "header": "sticky white bar, original logo left, concise anchor navigation, coral booking action",
+  "footer": "compact dark footer with aligned contact and navigation",
+  "idea": "On this page, Umasari's rooftop silhouette and rice-terrace views become the horizontal frames that organise each part of the stay.",
+  "liveThing": "Guests compare five real room types and their sizes, views, and photographs in place."
+}

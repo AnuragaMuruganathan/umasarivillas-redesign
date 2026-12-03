@@ -1,0 +1,202 @@
+{
+  "hero-pool": {
+    "src": "/images/hero-pool-large.webp",
+    "width": 1500,
+    "height": 781,
+    "small": {
+      "src": "/images/hero-pool-small.webp",
+      "width": 800,
+      "height": 417
+    }
+  },
+  "hero-rice": {
+    "src": "/images/hero-rice-large.webp",
+    "width": 1500,
+    "height": 781,
+    "small": {
+      "src": "/images/hero-rice-small.webp",
+      "width": 800,
+      "height": 417
+    }
+  },
+  "hero-river": {
+    "src": "/images/hero-river-large.webp",
+    "width": 1500,
+    "height": 781,
+    "small": {
+      "src": "/images/hero-river-small.webp",
+      "width": 800,
+      "height": 417
+    }
+  },
+  "welcome": {
+    "src": "/images/welcome-large.webp",
+    "width": 1200,
+    "height": 800,
+    "small": {
+      "src": "/images/welcome-small.webp",
+      "width": 800,
+      "height": 533
+    }
+  },
+  "riverside-suite": {
+    "src": "/images/riverside-suite-large.webp",
+    "width": 1200,
+    "height": 800,
+    "small": {
+      "src": "/images/riverside-suite-small.webp",
+      "width": 800,
+      "height": 533
+    }
+  },
+  "wooden-house": {
+    "src": "/images/wooden-house-large.webp",
+    "width": 1000,
+    "height": 667,
+    "small": {
+      "src": "/images/wooden-house-small.webp",
+      "width": 800,
+      "height": 534
+    }
+  },
+  "suite": {
+    "src": "/images/suite-large.webp",
+    "width": 1000,
+    "height": 667,
+    "small": {
+      "src": "/images/suite-small.webp",
+      "width": 800,
+      "height": 534
+    }
+  },
+  "joglo-villa": {
+    "src": "/images/joglo-villa-large.webp",
+    "width": 1000,
+    "height": 667,
+    "small": {
+      "src": "/images/joglo-villa-small.webp",
+      "width": 800,
+      "height": 534
+    }
+  },
+  "balinese-house": {
+    "src": "/images/balinese-house-large.webp",
+    "width": 1200,
+    "height": 800,
+    "small": {
+      "src": "/images/balinese-house-small.webp",
+      "width": 800,
+      "height": 533
+    }
+  },
+  "riverside-pool": {
+    "src": "/images/riverside-pool-large.webp",
+    "width": 1500,
+    "height": 992,
+    "small": {
+      "src": "/images/riverside-pool-small.webp",
+      "width": 800,
+      "height": 529
+    }
+  },
+  "yoga-hall": {
+    "src": "/images/yoga-hall-large.webp",
+    "width": 1127,
+    "height": 849,
+    "small": {
+      "src": "/images/yoga-hall-small.webp",
+      "width": 800,
+      "height": 603
+    }
+  },
+  "dining": {
+    "src": "/images/dining-large.webp",
+    "width": 1000,
+    "height": 667,
+    "small": {
+      "src": "/images/dining-small.webp",
+      "width": 800,
+      "height": 534
+    }
+  },
+  "offering": {
+    "src": "/images/offering-large.webp",
+    "width": 1000,
+    "height": 563,
+    "small": {
+      "src": "/images/offering-small.webp",
+      "width": 800,
+      "height": 450
+    }
+  },
+  "dancing": {
+    "src": "/images/dancing-large.webp",
+    "width": 1000,
+    "height": 718,
+    "small": {
+      "src": "/images/dancing-small.webp",
+      "width": 800,
+      "height": 574
+    }
+  },
+  "yoga": {
+    "src": "/images/yoga-large.webp",
+    "width": 1127,
+    "height": 849,
+    "small": {
+      "src": "/images/yoga-small.webp",
+      "width": 800,
+      "height": 603
+    }
+  },
+  "cooking": {
+    "src": "/images/cooking-large.webp",
+    "width": 1204,
+    "height": 907,
+    "small": {
+      "src": "/images/cooking-small.webp",
+      "width": 800,
+      "height": 603
+    }
+  },
+  "wedding": {
+    "src": "/images/wedding-large.webp",
+    "width": 1500,
+    "height": 1000,
+    "small": {
+      "src": "/images/wedding-small.webp",
+      "width": 800,
+      "height": 533
+    }
+  },
+  "cycling": {
+    "src": "/images/cycling-large.webp",
+    "width": 1380,
+    "height": 920,
+    "small": {
+      "src": "/images/cycling-small.webp",
+      "width": 800,
+      "height": 533
+    }
+  },
+  "gallery-terrace": {
+    "src": "/images/gallery-terrace-large.webp",
+    "width": 1000,
+    "height": 667,
+    "small": {
+      "src": "/images/gallery-terrace-small.webp",
+      "width": 800,
+      "height": 534
+    }
+  },
+  "gallery-pool": {
+    "src": "/images/gallery-pool-large.webp",
+    "width": 1200,
+    "height": 800,
+    "small": {
+      "src": "/images/gallery-pool-small.webp",
+      "width": 800,
+      "height": 533
+    }
+  }
+}

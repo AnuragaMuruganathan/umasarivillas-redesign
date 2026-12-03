@@ -1,0 +1,55 @@
+{
+  "site": "umasari-villa",
+  "originalUrl": "https://www.umasarivilla.com/",
+  "originalDomain": "umasarivilla.com",
+  "siteType": "single-page",
+  "industry": "villa",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Asul",
+    "allowed": ["Asul"],
+    "maxFamilies": 1
+  },
+  "colours": {
+    "brand": ["#ff5b57", "#1e1a11"],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": ["#experiences", "#gallery"]
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "subtle",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "#92 Mid-Century Modern",
+    "supporting": ["#46 Tactile / Textural"],
+    "layout": ["#63 Split-Screen Layout", "#64 Full-Bleed Image"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": [
+    "Direction dealt by tasteskill: The place carries it, seed 1170505053. Brand palette and Asul retained.",
+    "Original long copy is shortened without inventing prices, ratings, or amenities.",
+    "No play/pause controls, slide numbers, pinned sections, or inter-section overlays."
+  ]
+}
